@@ -1,0 +1,21 @@
+# Ignore virtual environment
+gesture-env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS & editor files
+.DS_Store
+.vscode/
+
+# Environment variables
+.env
+
+# Large or generated data
+*.zip
+*.npy
+*.h5
+*.keras
+*.json
